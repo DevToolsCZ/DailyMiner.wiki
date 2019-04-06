@@ -44,3 +44,7 @@ DailyMiner:
     STONE:
       max_to_break: 520
 ```
+
+## Blocked Mining
+Data saved in player_cache.yml.
+When 20 minutes expires player can break blocks.
